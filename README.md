@@ -25,7 +25,7 @@
 
 - 🎓 Computer Science Engineering undergraduate at Uttaranchal University.
 - 💻 Aspiring Full Stack Developer with a focus on MERN Stack development.
-- 🌱 Currently strengthening my skills in React.js, Node.js and Data Structures & Algorithms.
+- 🌱 Skilled in React.js, Node.js and Data Structures & Algorithms.
 - 💼 Former Software Developer Intern at Abawat India Pvt. Ltd.
 - 🧠 Practicing problem-solving and DSA using C++.
 - 🚀 Interested in building scalable, efficient and user-friendly applications.
