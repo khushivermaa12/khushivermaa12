@@ -129,17 +129,6 @@
 
 ---
 
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=khushivermaa12&bg_color=0d1117&color=ffffff&line=58a6ff&point=1f6feb&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Activity Graph"
-  />
-</p>
-
 ### 📅 Contribution Calendar
 
 <p align="center">
