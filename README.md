@@ -76,7 +76,7 @@
 
 ### 1. GitShare – GitHub Repository Sharing Platform ⭐
 
-🔗 [GitHub Repository](https://github.com/khushivermaa12/git-share)
+🔗 [View Repository](https://github.com/khushivermaa12/git-share)
 
 - Building a platform that enables users to securely share private GitHub repositories through time-limited access sessions.
 - Implementing GitHub OAuth authentication for secure user authorization.
