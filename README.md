@@ -1,7 +1,7 @@
 
 <!--
   GitHub Profile README
-  Username: khushivermaa12
+  Created for: khushivermaa12
 -->
 
 <h1 align="center">Hi 👋, I'm Khushi Verma</h1>
@@ -11,34 +11,34 @@
 </h3>
 
 <p align="center">
-  Building responsive web applications and scalable backend systems.
-  Passionate about problem-solving, clean code, and learning new technologies.
+  Building responsive web applications, scalable backend systems
+  and solving problems through code.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=khushivermaa12&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=khushivermaa12&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views" />
 </p>
 
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
 - 🎓 Computer Science Engineering undergraduate at Uttaranchal University.
-- 💻 Aspiring Full Stack Developer specializing in the MERN stack.
-- 🌱 Currently improving my skills in React.js, Node.js and Data Structures & Algorithms.
-- 🔭 Interested in building scalable and user-friendly web applications.
-- 💼 Former Software Developer Intern at **Abawat India Pvt. Ltd.**
-- 🧠 Practicing Data Structures and Algorithms using C++.
-- 🚀 Always eager to learn, build and explore new technologies.
+- 💻 Aspiring Full Stack Developer with a focus on MERN Stack development.
+- 🌱 Currently strengthening my skills in React.js, Node.js and Data Structures & Algorithms.
+- 💼 Former Software Developer Intern at Abawat India Pvt. Ltd.
+- 🧠 Practicing problem-solving and DSA using C++.
+- 🚀 Interested in building scalable, efficient and user-friendly applications.
+- 🎯 Always learning, experimenting and building something new.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
-**Languages**
+**Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=cpp,js,python,c,html,css" />
 </p>
 
 **Frontend Development**
@@ -47,83 +47,109 @@
   <img src="https://skillicons.dev/icons?i=react,tailwind,vite" />
 </p>
 
-**Backend Development & Database**
+**Backend & Database**
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
 </p>
 
-**Tools & Platforms**
+**Tools & Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,postman,vscode,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,postman,vscode,vercel,java,spring" />
 </p>
 
 ---
 
-### 💼 Internship Experience
+## 💼 Internship Experience
 
-**Software Developer Intern | Abawat India Pvt. Ltd.**
+### Software Developer Intern
+**Abawat India Pvt. Ltd. | June 2026 – August 2026**
 
-*June 2026 – August 2026*
-
-- Developed a full-stack platform monitoring and maintenance management system using React.js, Node.js, Express.js and MongoDB.
-- Implemented automated health checks, maintenance middleware, role-based dashboards and Docker-based deployment with NGINX reverse proxy.
-
----
-
-### 🚀 Featured Projects
-
-**1. Platform Monitoring & Maintenance Management System**
-
-- Real-time platform health monitoring with automated outage detection.
-- Maintenance middleware with automatic redirection after recovery.
-- Role-based admin and user dashboards.
-- Technologies: React.js, Node.js, Express.js, MongoDB, Docker, NGINX.
-
-**2. MERN Stack E-Commerce Website**
-
-- Developed product browsing, filtering, sorting and cart functionality.
-- Integrated Stripe, Razorpay and Cash on Delivery.
-- Built admin dashboard and JWT-based authentication.
-- Technologies: MongoDB, Express.js, React.js, Node.js.
-
-**3. Virtual Lab Platform for Rural STEM Education**
-
-- Educational platform concept designed to support practical STEM learning.
-- Focused on improving access to virtual laboratory experiences.
-
-**4. GitShare – GitHub Repository Sharing**
-
-- OAuth-based GitHub authentication.
-- Concept for sharing private repositories through time-limited access sessions.
+- Developed a full-stack Platform Monitoring and Maintenance Management System using React.js, Node.js, Express.js and MongoDB.
+- Implemented automated health checks, maintenance middleware, role-based dashboards and multi-language support.
+- Containerized the application using Docker and configured NGINX as a reverse proxy to serve maintenance pages during backend outages.
 
 ---
 
-### 📊 GitHub Statistics
+## 🚀 Featured Projects
+
+### 1. GitShare – GitHub Repository Sharing Platform ⭐
+
+🔗 [GitHub Repository](https://github.com/khushivermaa12/git-share)
+
+- Building a platform that enables users to securely share private GitHub repositories through time-limited access sessions.
+- Implementing GitHub OAuth authentication for secure user authorization.
+- Designed to provide controlled repository access without permanently exposing private repositories.
+- **Technologies:** React.js, Node.js, Express.js, MongoDB, GitHub OAuth.
+
+
+### 2. Parser-X – Custom Programming Language Compiler
+
+🔗 [View Repository](https://github.com/khushivermaa12/parser-x)
+
+- Developed a custom programming-language compiler with lexical analysis, parsing, AST generation and semantic analysis.
+- Implemented 20+ grammar rules, symbol tables, syntax validation and semantic error detection.
+- Integrated code optimization techniques including constant folding, constant propagation and dead-code elimination.
+- Built a Flask-based web interface to visualize compiler outputs.
+- **Technologies:** Python, C, Flask, HTML, CSS, JavaScript.
+
+### 3. Platform Monitoring & Maintenance Management System
+
+🔗 [View Repository](https://github.com/khushivermaa12/monitor-system.git)
+
+- Developed a real-time platform monitoring system with automated outage detection.
+- Implemented maintenance middleware with automatic redirection to original URLs after platform recovery.
+- Built role-based admin and user dashboards with multi-language support.
+- Integrated Docker and NGINX for deployment and reverse proxy management.
+- **Technologies:** React.js, Node.js, Express.js, MongoDB, Docker, NGINX.
+
+### 4. MERN Stack E-Commerce Website
+
+🔗 [View Repository](https://github.com/khushivermaa12/e-commerce-app.git)
+
+- Developed product browsing, filtering, sorting and shopping cart functionality.
+- Implemented order management and product variant selection.
+- Integrated Stripe, Razorpay and Cash on Delivery payment options.
+- Built an admin dashboard for product management and JWT-based authentication.
+- **Technologies:** MongoDB, Express.js, React.js, Node.js.
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=khushivermaa12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushivermaa12&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=khushivermaa12&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushivermaa12&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=khushivermaa12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=khushivermaa12&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
 
-### 📈 Contribution Graph
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khushivermaa12&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khushivermaa12&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
 </p>
 
 ---
 
-### 🤝 Connect With Me
+## 🎯 Current Goals
 
-<p align="left">
+- 📚 Strengthening Data Structures and Algorithms.
+- ⚛️ Improving React.js and advanced JavaScript skills.
+- 🌐 Building scalable full-stack applications.
+- 🐳 Exploring Docker, deployment and backend architecture.
+- 💼 Growing as a Full Stack Developer.
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
   <a href="https://github.com/khushivermaa12">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
@@ -132,10 +158,7 @@
   </a>
 </p>
 
----
-
 <p align="center">
-  💙 Thanks for visiting my profile!
-  <br/>
-  <b>Let's connect, collaborate and build something amazing.</b>
+  <i>Building. Learning. Improving. One commit at a time. 💻</i>
 </p>
+
